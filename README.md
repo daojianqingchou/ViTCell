@@ -1,1 +1,1 @@
-Official codes for paper "Coupled hydrodynamic focusing and rotation enable high-throughput single-cell morphometry", which are mainly borrowed from ViT (An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale).
+This repo is built upon ViT (An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale), from which we borrow the official codes to conduct the experiments for our paper: Coupled hydrodynamic focusing and rotation enable high-throughput single-cell morphometry.
